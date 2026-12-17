@@ -5,14 +5,16 @@ Student at Emerald High School
 
 Programmer and Embedded Systems nerd
 
-Software: Python, HTML/CSS, JavaScript, and C/C++, learning Shell Script and Assembly
+Software: Python, HTML/CSS, JavaScript, C/C++, Shellscript
 
 Systems: MacOS, Windows
 
-Embedded (Microcontroller families): RP2, Atmel AVR, ESP32, STM32
+Embedded (Microcontroller families): RP2, Atmel AVR, ESP32
 
+Webdev: Flask, Django
 
 ## Website
+
 Multiplex64 is a small web tools site.
 
 It's created with Python and Flask, and run via Pythonanywhere.
