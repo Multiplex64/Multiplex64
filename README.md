@@ -17,14 +17,8 @@ Webdev: Flask, Django
 
 Multiplex64 is a small web tools site.
 
-It's created with Python and Flask, and run via Pythonanywhere.
+It's created with Pythonanywhere.
 
 Site located at:
 
 https://multiplex64.pythonanywhere.com
-
-### Major website overhaul coming soon!
-
-Visit the site to learn more.
-
-https://google.com
